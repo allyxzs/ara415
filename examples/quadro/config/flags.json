@@ -1,0 +1,12 @@
+{
+  "flags": [
+    { "key": "novo-checkout", "owner": "marina", "description": "Checkout em uma página", "default": true, "rollout": 100, "createdAt": "2025-01-10" },
+    { "key": "busca-v2", "owner": "rafael", "description": "Busca com tolerância a erro de digitação", "default": false, "rollout": 25, "createdAt": "2026-11-02" },
+    { "key": "relatorio-legado", "owner": "", "description": "", "default": false, "rollout": 0, "createdAt": "2024-03-01" },
+    { "key": "pagamento-pix", "owner": "marina", "description": "Pix no checkout", "default": true, "rollout": 50, "createdAt": "2026-08-15", "dependsOn": ["novo-checkout"] },
+    { "key": "cupom-relampago", "owner": "leo", "description": "Cupom de 20% por 1 hora", "default": true, "rollout": 100, "createdAt": "2026-12-01", "conflictsWith": ["desconto-fixo"], "dependsOn": ["desconto-fixo"] },
+    { "key": "desconto-fixo", "owner": "leo", "description": "", "default": true, "rollout": 100, "createdAt": "2026-06-20", "dependsOn": ["cupom-relampago"] },
+    { "key": "modo-escuro", "owner": "ana", "description": "Tema escuro da loja", "default": false, "rollout": 40, "createdAt": "2026-12-01" },
+    { "key": "exportacao-pdf", "owner": "", "description": "Exportar relatório em PDF", "default": false, "rollout": 10, "createdAt": "2026-05-10", "expiresAt": "2026-10-01", "dependsOn": ["relatorio-legado"] }
+  ]
+}

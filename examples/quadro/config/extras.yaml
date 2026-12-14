@@ -1,0 +1,13 @@
+# Chaves experimentais da loja
+flags:
+  - key: beta-dashboard
+    owner: ana
+    description: Painel novo para lojistas beta
+    default: false
+    rollout: 10
+    createdAt: 2026-11-20
+  - key: sincronizacao-offline
+    description: Fila offline do aplicativo
+    default: false
+    rollout: 0
+    createdAt: 2026-04-01
