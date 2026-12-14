@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="636" viewBox="0 0 820 636" role="img" aria-label="Esquema do quadro elétrico de feature flags do exemplo embutido">
+<defs><linearGradient id="chapa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d7276"/><stop offset="0.5" stop-color="#4c5054"/><stop offset="1" stop-color="#2f3337"/></linearGradient></defs>
+<rect width="820" height="636" fill="#242628"/>
+<rect x="14" y="14" width="792" height="608" rx="14" fill="url(#chapa)" stroke="#22252a" stroke-width="2"/>
+<circle cx="38" cy="38" r="13" fill="#7d838a" stroke="#2c3034" stroke-width="2"/>
+<line x1="29" y1="38" x2="47" y2="38" stroke="#2c3034" stroke-width="4" stroke-linecap="round" transform="rotate(38 38 38)"/>
+<circle cx="782" cy="38" r="13" fill="#7d838a" stroke="#2c3034" stroke-width="2"/>
+<line x1="773" y1="38" x2="791" y2="38" stroke="#2c3034" stroke-width="4" stroke-linecap="round" transform="rotate(108 782 38)"/>
+<circle cx="38" cy="598" r="13" fill="#7d838a" stroke="#2c3034" stroke-width="2"/>
+<line x1="29" y1="598" x2="47" y2="598" stroke="#2c3034" stroke-width="4" stroke-linecap="round" transform="rotate(158 38 598)"/>
+<circle cx="782" cy="598" r="13" fill="#7d838a" stroke="#2c3034" stroke-width="2"/>
+<line x1="773" y1="598" x2="791" y2="598" stroke="#2c3034" stroke-width="4" stroke-linecap="round" transform="rotate(53 782 598)"/>
+<rect x="60" y="44" width="700" height="74" rx="6" fill="#1e2023" stroke="#101214"/>
+<text x="84" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="3" fill="#f2c14e">⚡ ARA 415 · INTERRUPTOR</text>
+<text x="84" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#d8d2c2">NENHUMA CHAVE ESQUECIDA NO QUADRO — SAÚDE 34/100</text>
+<path d="M138 246 C 138 264, 410 562, 410 584" fill="none" stroke="#e5484d" stroke-width="3" opacity="0.85"/>
+<rect x="60" y="142" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="70" y="152" width="136" height="20" rx="3" fill="#050606"/>
+<text x="138" y="166" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">exportacao-pdf</text>
+<rect x="116" y="180" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="128" y="189" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(24 138 204)"/>
+<circle cx="188" cy="204" r="11" fill="#3a3d40" stroke="#17191c" stroke-width="3"/>
+<text x="138" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">1 USO(S)</text>
+<path d="M320 246 C 320 264, 410 562, 410 584" fill="none" stroke="#f2b33d" stroke-width="3" opacity="0.85"/>
+<rect x="242" y="142" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="252" y="152" width="136" height="20" rx="3" fill="#050606"/>
+<text x="320" y="166" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">relatorio-legado</text>
+<rect x="298" y="180" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="310" y="189" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(24 320 204)"/>
+<circle cx="370" cy="204" r="11" fill="#e5484d" stroke="#17191c" stroke-width="3"/>
+<text x="320" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">MORTA · SEMPRE DESLIGADA</text>
+<path d="M502 246 C 502 264, 410 562, 410 584" fill="none" stroke="#57d95e" stroke-width="3" opacity="0.85"/>
+<rect x="424" y="142" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="434" y="152" width="136" height="20" rx="3" fill="#050606"/>
+<text x="502" y="166" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">sincronizacao-offline</text>
+<rect x="480" y="180" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="492" y="189" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(24 502 204)"/>
+<circle cx="552" cy="204" r="11" fill="#e5484d" stroke="#17191c" stroke-width="3"/>
+<text x="502" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">MORTA · SEMPRE DESLIGADA</text>
+<path d="M684 246 C 684 264, 410 562, 410 584" fill="none" stroke="#4da3ff" stroke-width="3" opacity="0.85"/>
+<rect x="606" y="142" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="616" y="152" width="136" height="20" rx="3" fill="#050606"/>
+<text x="684" y="166" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">chat-ao-vivo</text>
+<rect x="662" y="180" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="674" y="189" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(24 684 204)"/>
+<circle cx="734" cy="204" r="11" fill="#e5484d" stroke="#17191c" stroke-width="3"/>
+<text x="684" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">FANTASMA</text>
+<path d="M138 364 C 138 382, 410 562, 410 584" fill="none" stroke="#c792ea" stroke-width="3" opacity="0.85"/>
+<rect x="60" y="260" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="70" y="270" width="136" height="20" rx="3" fill="#050606"/>
+<text x="138" y="284" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">recomendacao-ia</text>
+<rect x="116" y="298" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="128" y="307" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(24 138 322)"/>
+<circle cx="188" cy="322" r="11" fill="#e5484d" stroke="#17191c" stroke-width="3"/>
+<text x="138" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">FANTASMA</text>
+<path d="M320 364 C 320 382, 410 562, 410 584" fill="none" stroke="#ff8a5c" stroke-width="3" opacity="0.85"/>
+<rect x="242" y="260" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="252" y="270" width="136" height="20" rx="3" fill="#050606"/>
+<text x="320" y="284" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">cupom-relampago</text>
+<rect x="298" y="298" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="310" y="297" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(-24 320 322)"/>
+<circle cx="370" cy="322" r="11" fill="#ffb02e" stroke="#17191c" stroke-width="3"/>
+<text x="320" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">1 USO(S) · SEMPRE LIGADA</text>
+<path d="M502 364 C 502 382, 410 562, 410 584" fill="none" stroke="#4dd0c4" stroke-width="3" opacity="0.85"/>
+<rect x="424" y="260" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="434" y="270" width="136" height="20" rx="3" fill="#050606"/>
+<text x="502" y="284" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">novo-checkout</text>
+<rect x="480" y="298" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="492" y="297" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(-24 502 322)"/>
+<circle cx="552" cy="322" r="11" fill="#ffb02e" stroke="#17191c" stroke-width="3"/>
+<text x="502" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">3 USO(S) · SEMPRE LIGADA</text>
+<path d="M684 364 C 684 382, 410 562, 410 584" fill="none" stroke="#f5f2e8" stroke-width="3" opacity="0.85"/>
+<rect x="606" y="260" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="616" y="270" width="136" height="20" rx="3" fill="#050606"/>
+<text x="684" y="284" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">desconto-fixo</text>
+<rect x="662" y="298" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="674" y="297" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(-24 684 322)"/>
+<circle cx="734" cy="322" r="11" fill="#ffb02e" stroke="#17191c" stroke-width="3"/>
+<text x="684" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">1 USO(S) · SEMPRE LIGADA</text>
+<path d="M138 482 C 138 500, 410 562, 410 584" fill="none" stroke="#e5484d" stroke-width="3" opacity="0.85"/>
+<rect x="60" y="378" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="70" y="388" width="136" height="20" rx="3" fill="#050606"/>
+<text x="138" y="402" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">modo-escuro</text>
+<rect x="116" y="416" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="128" y="425" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(24 138 440)"/>
+<circle cx="188" cy="440" r="11" fill="#3a3d40" stroke="#17191c" stroke-width="3"/>
+<text x="138" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">1 USO(S) · SEMPRE LIGADA</text>
+<path d="M320 482 C 320 500, 410 562, 410 584" fill="none" stroke="#f2b33d" stroke-width="3" opacity="0.85"/>
+<rect x="242" y="378" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="252" y="388" width="136" height="20" rx="3" fill="#050606"/>
+<text x="320" y="402" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">beta-dashboard</text>
+<rect x="298" y="416" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="310" y="425" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(24 320 440)"/>
+<circle cx="370" cy="440" r="11" fill="#3a3d40" stroke="#17191c" stroke-width="3"/>
+<text x="320" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">1 USO(S)</text>
+<path d="M502 482 C 502 500, 410 562, 410 584" fill="none" stroke="#57d95e" stroke-width="3" opacity="0.85"/>
+<rect x="424" y="378" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="434" y="388" width="136" height="20" rx="3" fill="#050606"/>
+<text x="502" y="402" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">busca-v2</text>
+<rect x="480" y="416" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="492" y="425" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(24 502 440)"/>
+<circle cx="552" cy="440" r="11" fill="#3a3d40" stroke="#17191c" stroke-width="3"/>
+<text x="502" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">1 USO(S)</text>
+<path d="M684 482 C 684 500, 410 562, 410 584" fill="none" stroke="#4da3ff" stroke-width="3" opacity="0.85"/>
+<rect x="606" y="378" width="156" height="104" rx="7" fill="#3c4045" stroke="#1c1f23"/>
+<rect x="616" y="388" width="136" height="20" rx="3" fill="#050606"/>
+<text x="684" y="402" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f5f2e8" text-anchor="middle">pagamento-pix</text>
+<rect x="662" y="416" width="44" height="48" rx="8" fill="#17191c"/>
+<rect x="674" y="415" width="20" height="40" rx="7" fill="#d7dce0" stroke="#6d7379" transform="rotate(-24 684 440)"/>
+<circle cx="734" cy="440" r="11" fill="#57d95e" stroke="#17191c" stroke-width="3"/>
+<text x="684" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#ddd6c4" text-anchor="middle">1 USO(S)</text>
+<rect x="380" y="582" width="60" height="10" rx="3" fill="#17191c"/>
+<text x="410" y="614" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e8e4d8" text-anchor="middle">10 definidas · 2 mortas · 2 fantasmas · 3 sem dono · 3 combinações arriscadas · 12 usos</text>
+</svg>
