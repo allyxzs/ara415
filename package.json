@@ -1,0 +1,21 @@
+{
+  "author": "allyxzs",
+  "bin": {
+    "ara415": "bin/ara415"
+  },
+  "description": "ARA 415 — Interruptor: auditor local de feature flags. Nenhuma chave esquecida no quadro.",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "name": "ara415",
+  "private": true,
+  "scripts": {
+    "demo": "node --experimental-strip-types src/cli.ts demo",
+    "grafico": "node --experimental-strip-types src/cli.ts grafico",
+    "serve": "node --experimental-strip-types src/cli.ts serve",
+    "test": "node --experimental-strip-types --test \"tests/*.test.ts\""
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
